@@ -101,7 +101,7 @@ Review all parameters and estimated AWS costs before creating the stack.
 
 ---
 
-##Project Scope & Limitations
+## Project Scope & Limitations
 
 - The infrastructure uses two EC2 application instances behind an Application Load Balancer.
 - The RDS database is configured as Single-AZ.
