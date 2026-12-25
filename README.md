@@ -124,6 +124,6 @@ Review all parameters and estimated AWS costs before creating the stack.
 
 ---
 
-## 💻 Technologies
+## Technologies
 
 `AWS` `CloudFormation` `YAML` `VPC` `EC2` `ALB` `RDS` `S3` `Lambda` `SNS` `IAM`
